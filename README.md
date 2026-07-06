@@ -244,7 +244,7 @@ https://mern-stack-server-app-nischalaremanda.onrender.com
 
 # 👨‍💻 Author
 
-**Nischal Aremanda**  
+**YASHASVI KOWSHIK CHALLAGUNDLA**  
 Full Stack Developer  
 
 Tech Interests:
